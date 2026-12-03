@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-02T11:43:29",
+  "last_run": "2026-12-03T15:47:07",
   "run_status": "failed",
   "errors": [
     {
@@ -23,9 +23,9 @@
       "reason": "IndexError: single positional indexer is out-of-bounds"
     },
     {
-      "file": "amazon_returns_api",
-      "type": "AMAZON",
-      "reason": "AZ Returns: parse failed \u2014 Invalid comparison between dtype=datetime64[ns] and date"
+      "file": "stock_return_credit",
+      "type": "STOCK",
+      "reason": "Return credit: fetch_return_receipts failed \u2014 <HttpError 503 when requesting https://sheets.googleapis.com/v4/spreadsheets/1R5JRyFXYu-85426QwhwZpWmL_BrjLd5-BPER1T23zVY/values/Receipts%21A%3AZ?alt=json returned \"The service is currently unavailable.\". Details: \"The service is currently unavailable.\">"
     }
   ],
   "warnings": [],
@@ -921,7 +921,7 @@
       "fk_return_reasons": 52
     },
     "fk_views": {
-      "fk_daily": 8050
+      "fk_daily": 7914
     },
     "fk_keywords": {
       "fk_keywords": 11058
@@ -955,7 +955,7 @@
     }
   },
   "manifest_cross_check": {
-    "checked_at": "2026-12-02",
+    "checked_at": "2026-12-03",
     "window_days": 14,
     "streams": {
       "me_orders": {
