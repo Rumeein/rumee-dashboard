@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-16T06:27:01",
+  "last_run": "2026-12-16T21:38:46",
   "run_status": "failed",
   "errors": [
     {
@@ -21,6 +21,11 @@
       "file": "fk_payments_flipkart_payments.xlsx",
       "type": "FK_PAYMENTS",
       "reason": "IndexError: single positional indexer is out-of-bounds"
+    },
+    {
+      "file": "amazon_returns_api",
+      "type": "AMAZON",
+      "reason": "AZ Returns: parse failed \u2014 Invalid comparison between dtype=datetime64[ns] and date"
     },
     {
       "file": "stock_return_credit",
@@ -53,7 +58,7 @@
     "fk_orders": "2026-09-13",
     "fk_returns": "2026-08-28",
     "az_monthly": "2026-12",
-    "az_orders": "2026-12-13",
+    "az_orders": "2026-12-15",
     "az_returns": "2026-12-07",
     "az_settlement": "2026-12-15T07:43:36+00:00"
   },
@@ -653,6 +658,11 @@
         "from": "2026-12-11",
         "to": "2026-12-11",
         "missing_days": 1
+      },
+      {
+        "from": "2026-12-13",
+        "to": "2026-12-13",
+        "missing_days": 1
       }
     ],
     "az_returns": [
@@ -1007,7 +1017,7 @@
       "az_monthly": 12
     },
     "az_orders": {
-      "az_orders_daily": 419
+      "az_orders_daily": 420
     },
     "az_settlement": {
       "az_settlement": 315
