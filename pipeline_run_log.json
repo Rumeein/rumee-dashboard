@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-23T19:32:05",
+  "last_run": "2026-12-24T19:29:31",
   "run_status": "failed",
   "errors": [
     {
@@ -53,8 +53,8 @@
     "fk_orders": "2026-09-13",
     "fk_returns": "2026-08-28",
     "az_monthly": "2026-12",
-    "az_orders": "2026-12-20",
-    "az_returns": "2026-12-20",
+    "az_orders": "2026-12-22",
+    "az_returns": "2026-12-22",
     "az_settlement": "2026-12-22T07:46:10+00:00"
   },
   "stream_gaps": {
@@ -663,6 +663,11 @@
         "from": "2026-12-15",
         "to": "2026-12-15",
         "missing_days": 1
+      },
+      {
+        "from": "2026-12-18",
+        "to": "2026-12-20",
+        "missing_days": 3
       }
     ],
     "az_returns": [
@@ -998,7 +1003,7 @@
       "fk_return_reasons": 52
     },
     "fk_views": {
-      "fk_daily": 5204
+      "fk_daily": 5070
     },
     "fk_keywords": {
       "fk_keywords": 11058
@@ -1022,7 +1027,7 @@
       "az_monthly": 12
     },
     "az_orders": {
-      "az_orders_daily": 423
+      "az_orders_daily": 427
     },
     "az_settlement": {
       "az_settlement": 319
@@ -1032,7 +1037,7 @@
     }
   },
   "manifest_cross_check": {
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-24",
     "window_days": 14,
     "streams": {
       "me_orders": {
